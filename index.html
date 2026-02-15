@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To the Absolute Love of My Life ❤️</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Outfit:wght@300;400;600&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+    <div id="loading-screen">
+        <div class="loading-heart"></div>
+        <div class="loading-text">Preparing your surprise... ❤️</div>
+    </div>
+
+    <div id="app" class="hidden-init">
+        <div class="beating-heart"></div>
+        <!-- Section 1: The Invitation -->
+        <section id="hero" class="screen">
+            <div class="content">
+                <h1>Momma.</h1>
+                <p class="question">The day might be over but, Wanna be my Valentine?</p>
+                <div class="actions">
+                    <button id="yesBtn">ACCEPT</button>
+                    <button id="noBtn">DECLINE</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: The Dashboard -->
+        <section id="main-content" class="screen hidden">
+            <nav class="top-nav">
+                <span class="logo">Dearest Mummy</span>
+            </nav>
+
+            <div class="scroll-container">
+                <!-- Message -->
+                <div class="section-title">A Message for You</div>
+                <div class="card glass message-card">
+                    <div class="message-content">
+                        <p id="typed-text"></p>
+                    </div>
+                </div>
+
+                <!-- Polaroid Pile -->
+                <div class="section-title">A splash from the past</div>
+                <div id="polaroid-pile" class="polaroid-pile">
+                    <!-- Polaroids generated via JS -->
+                </div>
+
+                <!-- Video Grid Section -->
+                <div class="section-title">In my next life, I'd stil choose you</div>
+                <div id="video-grid" class="video-grid">
+                    <!-- Videos generated via JS -->
+                </div>
+
+                <div id="hollywood-container" class="hollywood-container">
+                    <div class="hollywood-sign">
+                        <span class="letter" data-letter="I">I</span>
+                        <span class="letter" data-letter="L">L</span>
+                        <span class="letter" data-letter="O">O</span>
+                        <span class="letter" data-letter="V">V</span>
+                        <span class="letter" data-letter="E">E</span>
+                        <span class="letter" data-letter="Y">Y</span>
+                        <span class="letter" data-letter="O">O</span>
+                        <span class="letter" data-letter="U">U</span>
+                    </div>
+                </div>
+
+                <div class="finale-spacer"></div>
+                
+                <div class="final-signature">
+                    To my Nosey Mummy, <br>
+                    Always and forever your baby, <br>
+                    AyiBaby ❤️
+                </div>
+            </div>
+
+            <!-- Floating Audio Player -->
+            <div class="audio-player-card">
+                <div class="player-display">
+                    <div class="now-playing-text">
+                        <span class="now-label">♫ </span>
+                        <span class="song-title" id="currentSongDisplay">Celine Dion</span>
+                        <span class="next-separator"> → </span>
+                        <span class="next-title" id="nextSongDisplay">Malo</span>
+                    </div>
+                </div>
+
+                <div class="player-buttons-footer">
+                    <button id="prevBtn" class="player-btn-mini" title="Previous">
+                        <i class="fas fa-step-backward"></i>
+                    </button>
+                    <button id="playPauseBtn" class="music-btn" title="Play">
+                        <span id="playIcon">PLAY</span>
+                    </button>
+                    <button id="nextBtn" class="player-btn-mini" title="Next">
+                        <i class="fas fa-step-forward"></i>
+                    </button>
+                </div>
+
+                <audio id="bgMusic" preload="auto">
+                    <source src="songs/celion_dion.mp3" type="audio/mpeg">
+                </audio>
+            </div>
+        </section>
+    </div>
+
+    <!-- Celebration Overlay -->
+    <div id="celebration" class="hidden">
+        <canvas id="confetti-canvas"></canvas>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
